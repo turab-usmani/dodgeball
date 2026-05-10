@@ -1,3 +1,9 @@
-[gd_scene format=3 uid="uid://caaojwbbdiewc"]
+[gd_scene format=3 uid="uid://d3fl0ordrk66e"]
 
-[node name="main" type="Node2D" unique_id=1349857965]
+[ext_resource type="Script" uid="uid://bndv58ygmpg07" path="res://scripts/main.gd" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://buq545u8ggvdo" path="res://scenes/ball.tscn" id="2_0wfyh"]
+
+[node name="main" type="Node2D" unique_id=1097156788]
+script = ExtResource("1_o5qli")
+
+[node name="Ball" parent="." unique_id=911187964 instance=ExtResource("2_0wfyh")]

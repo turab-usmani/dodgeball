@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://b4sqd22utcbvx"]
+
+[node name="Attacker" type="Area2D" unique_id=910572827]
